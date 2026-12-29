@@ -31,28 +31,6 @@
 2. Put the mod JAR in your `mods` folder.
 3. Launch the game using the NeoForge profile.
 
-## ソースからのビルド / Build from source
-
-Java 21 JDKを用意し、プロジェクトのルートディレクトリで実行してください。
-
-```bash
-./gradlew build
-```
-
-Windows:
-
-```bat
-gradlew.bat build
-```
-
-The build output is normally generated in `build/libs/`.
-
-## プロジェクト構成 / Project layout
-
-- `src/main/java/` — Javaソースコード / Java source code
-- `src/main/resources/` — Modメタデータ、テクスチャ、モデル、レシピ、タグ、ワールド生成データ / Metadata, textures, models, recipes, tags, and world-generation data
-- `build.gradle`, `settings.gradle`, `gradle.properties` — ビルド設定 / Build configuration
-
 ## 開発状況 / Development status
 
 このREADMEは公開リポジトリに含まれるプロジェクト内容を基準にしています。ゲーム内での動作確認ができていない機能や環境について、動作を保証するものではありません。
