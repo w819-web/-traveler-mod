@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "tabibito_kobo:pickaxe_template" },
+  "base": { "item": "minecraft:netherite_pickaxe" },
+  "addition": { "item": "tabibito_kobo:ancient_alloy" },
+  "result": {
+    "id": "tabibito_kobo:ancient_pickaxe"
+  }
+}

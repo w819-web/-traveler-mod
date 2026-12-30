@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["RRR", "RRR"],
+  "key": { "R": { "item": "tabibito_kobo:raw_ancient_ore" } },
+  "result": { "id": "tabibito_kobo:compacted_ancient_ore" }
+}

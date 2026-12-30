@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tabibito_kobo:sunken_ruins",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 64,
+    "separation": 20,
+    "salt": 857014
+  }
+}

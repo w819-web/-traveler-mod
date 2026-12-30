@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [{ "item": "tabibito_kobo:ancient_alloy_block" }],
+  "result": { "id": "tabibito_kobo:ancient_alloy", "count": 9 }
+}

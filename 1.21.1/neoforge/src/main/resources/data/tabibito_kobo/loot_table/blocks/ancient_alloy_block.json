@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [{ "type": "minecraft:item", "name": "tabibito_kobo:ancient_alloy_block" }]
+    }
+  ]
+}

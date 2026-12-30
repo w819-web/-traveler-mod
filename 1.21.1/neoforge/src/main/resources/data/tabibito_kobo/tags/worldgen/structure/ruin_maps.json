@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "tabibito_kobo:mossy_temple",
+    "tabibito_kobo:buried_temple",
+    "tabibito_kobo:cliff_watchtower",
+    "tabibito_kobo:sunken_ruins",
+    "tabibito_kobo:forest_altar",
+    "tabibito_kobo:underground_forge",
+    "tabibito_kobo:ruined_fort",
+    "tabibito_kobo:frozen_outpost",
+    "tabibito_kobo:old_mine"
+  ]
+}

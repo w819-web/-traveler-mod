@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "tabibito_kobo:shovel_template" },
+  "base": { "item": "minecraft:netherite_shovel" },
+  "addition": { "item": "tabibito_kobo:ancient_alloy" },
+  "result": {
+    "id": "tabibito_kobo:ancient_shovel"
+  }
+}

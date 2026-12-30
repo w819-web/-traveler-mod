@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": { "item": "tabibito_kobo:compacted_ancient_ore" },
+  "result": {
+    "id": "tabibito_kobo:ancient_alloy"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

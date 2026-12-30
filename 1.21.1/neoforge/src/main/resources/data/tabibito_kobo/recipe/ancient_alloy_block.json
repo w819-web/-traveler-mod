@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": ["III", "III", "III"],
+  "key": { "I": { "item": "tabibito_kobo:ancient_alloy" } },
+  "result": { "id": "tabibito_kobo:ancient_alloy_block" }
+}

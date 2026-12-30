@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["DDD", "DTD", "DSD"],
+  "key": {
+    "D": { "item": "tabibito_kobo:ancient_alloy" },
+    "T": { "item": "tabibito_kobo:axe_template" },
+    "S": { "item": "minecraft:stone" }
+  },
+  "result": { "id": "tabibito_kobo:axe_template", "count": 2 }
+}
