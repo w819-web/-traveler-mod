@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "tabibito_kobo:block/ancient_alloy_block"
+  }
+}

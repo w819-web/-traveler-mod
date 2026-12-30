@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "tabibito_kobo:block/ancient_deepslate_ore_top",
+    "bottom": "tabibito_kobo:block/ancient_deepslate_ore_top",
+    "side": "tabibito_kobo:block/ancient_deepslate_ore"
+  }
+}

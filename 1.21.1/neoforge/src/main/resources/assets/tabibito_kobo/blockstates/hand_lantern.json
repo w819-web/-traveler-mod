@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "hanging=false": { "model": "tabibito_kobo:block/hand_lantern" },
+    "hanging=true": { "model": "tabibito_kobo:block/hand_lantern" }
+  }
+}
