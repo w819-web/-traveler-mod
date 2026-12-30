@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: simpleenemymod
+Specification-Vendor: NekoYuni
+Specification-Version: 1
+Implementation-Title: SimpleEnemyMod - Git
+Implementation-Version: 1.20.1-0.1.7-beta
+Implementation-Vendor: NekoYuni
+Implementation-Timestamp: 2026-12-07T13:45:24-0300
+
